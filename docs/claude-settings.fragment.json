@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "mezzostudio-creative-work": {
+      "source": {
+        "source": "github",
+        "repo": "mezzostudio/creative-brief-distribution"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "creative-brief@mezzostudio-creative-work": true
+  }
+}

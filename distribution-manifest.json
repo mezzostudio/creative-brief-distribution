@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "repository": "https://github.com/mezzostudio/creative-brief-distribution",
+  "files": {
+    ".agents/plugins/marketplace.json": "e4b4f152a85bfb573b4c7f10a3779ea3800432573e3a19e4bb11bf9972747ee4",
+    ".claude-plugin/marketplace.json": "27e92f569a25bf73035df58b4a78d7430f2056daaf8370dda772291a85506f79",
+    ".github/workflows/promote-distribution.yml": "fb48049d539f42dc82c1b40dfb25d2e61b37c3a4759b9fb101193ea046d9411f",
+    "README.md": "f9ddf833b66077e3f62806b15336718bbb6895ee59c1827556e34b69d57e8593",
+    "claude/creative-brief/.claude-plugin/plugin.json": "f714bc98116ffb9c1b1a96f90ec9129421d17df33db4a6613dda6397adedd6e8",
+    "claude/creative-brief/skills/creative-brief/SKILL.md": "089f2430a9b384bcab95c8ef71393479d6dd3f247d12830ff9b18af871b9adf4",
+    "docs/INSTALL_PROMPT.md": "2b9fb10995d7063f67153ce7d98c3e28501f27316667d9902a95bcfc9bdce6b4",
+    "docs/claude-settings.fragment.json": "e00f40e599e887d71d1efa682bb3a00573ff908c3d16f02dd76c49a991de644a",
+    "gemini-extension.json": "d1d1f9e41dc5a2bf0ef42b2a1d505e4d26ed9b62c683eb8beff51e16a8a8dc22",
+    "plugins/creative-work-brief-architect/mcp.json": "46698924e91fe8977a90c7894b1ed5b5b0b37d2459aa860c338926c13e9af536",
+    "plugins/creative-work-brief-architect/plugin.json": "304b0280e139965af08aa2c74c3ac3ffe104b17246f2cadac890943612462336",
+    "plugins/creative-work-brief-architect/skills/creative-brief/SKILL.md": "089f2430a9b384bcab95c8ef71393479d6dd3f247d12830ff9b18af871b9adf4",
+    "plugins/creative-work-brief-architect/skills/creative-brief/agents/openai.yaml": "7fc4f2ca1ee7af30e58095f3f31b7b9cdac3a507fdd7d533387c8eaefc08c91b",
+    "skills/creative-brief/SKILL.md": "089f2430a9b384bcab95c8ef71393479d6dd3f247d12830ff9b18af871b9adf4"
+  }
+}
