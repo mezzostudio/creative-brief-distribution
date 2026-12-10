@@ -1,0 +1,14 @@
+{
+  "name": "mezzostudio-creative-work",
+  "owner": {
+    "name": "Jacopo Scudellari"
+  },
+  "description": "Creative Brief: metodo creativo remoto e skill aggiornata da GitHub.",
+  "plugins": [
+    {
+      "name": "creative-brief",
+      "source": "./claude/creative-brief",
+      "description": "Collega il progetto al metodo privato Creative Brief eseguito dal server, con accesso personale su invito e skill minima indipendente dal modello."
+    }
+  ]
+}

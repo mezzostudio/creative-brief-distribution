@@ -1,0 +1,14 @@
+{
+  "name": "creative-brief",
+  "version": "2.0.0",
+  "description": "Collega il progetto al metodo privato Creative Brief eseguito dal server, con accesso personale su invito e skill minima indipendente dal modello.",
+  "author": {
+    "name": "Jacopo Scudellari"
+  },
+  "mcpServers": {
+    "creative-brief": {
+      "type": "http",
+      "url": "https://creative-work-brief-architect.mezzostudio-info.workers.dev/mcp"
+    }
+  }
+}

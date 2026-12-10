@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "creative-work-brief-architect",
+  "version": "2.0.0",
+  "description": "Collega il progetto al metodo privato Creative Brief eseguito dal server, con accesso personale su invito e skill minima indipendente dal modello.",
+  "author": {
+    "name": "Jacopo Scudellari"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Creative Brief",
+        "shortDescription": "Avvia il percorso creativo con il metodo aggiornato via MCP.",
+        "developerName": "Jacopo Scudellari",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "defaultPrompt": [
+          "Avvia il progetto dalla cartella autorizzata e analizza tutti i file prima dell’intervista."
+        ]
+      }
+    }
+  }
+}

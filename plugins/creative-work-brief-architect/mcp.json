@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "creative-brief": {
+      "type": "streamable-http",
+      "url": "https://creative-work-brief-architect.mezzostudio-info.workers.dev/mcp"
+    }
+  }
+}

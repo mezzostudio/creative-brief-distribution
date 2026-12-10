@@ -1,0 +1,6 @@
+interface:
+  display_name: "Creative Brief"
+  short_description: "Avvia il percorso creativo con il metodo aggiornato via MCP."
+  default_prompt: "Usa $creative-brief per collegarti al servizio privato e avviare o riprendere il progetto dalla cartella autorizzata."
+policy:
+  allow_implicit_invocation: true
