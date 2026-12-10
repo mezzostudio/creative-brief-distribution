@@ -1,6 +1,6 @@
 {
   "name": "creative-brief",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Collega il progetto al metodo privato Creative Brief eseguito dal server, con accesso personale su invito e skill minima indipendente dal modello.",
   "mcpServers": {
     "creative-brief": {

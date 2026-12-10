@@ -1,4 +1,4 @@
-# Creative Brief 2.0.0
+# Creative Brief 2.0.1
 
 Pacchetti pubblici minimi per collegarsi al servizio privato Creative Brief. Chiunque può leggere e installare questi file senza accesso ai repository privati; l’uso del servizio è riservato agli account GitHub personali invitati dal proprietario.
 
