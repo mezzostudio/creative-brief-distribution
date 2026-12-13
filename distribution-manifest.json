@@ -1,20 +1,26 @@
 {
-  "version": "2.0.1",
+  "version": "2.3.0",
   "repository": "https://github.com/mezzostudio/creative-brief-distribution",
   "files": {
     ".agents/plugins/marketplace.json": "e4b4f152a85bfb573b4c7f10a3779ea3800432573e3a19e4bb11bf9972747ee4",
-    ".claude-plugin/marketplace.json": "27e92f569a25bf73035df58b4a78d7430f2056daaf8370dda772291a85506f79",
+    ".antigravity-plugin/plugin.json": "36d36798a5b0528a760b2db4c040869257e4c27415439abc2f9c9179e1c027f1",
+    ".claude-plugin/marketplace.json": "d2b16790934814439d77aadd59326284620b88aed9fc169d2f64a227e50cf40f",
     ".github/workflows/promote-distribution.yml": "fb48049d539f42dc82c1b40dfb25d2e61b37c3a4759b9fb101193ea046d9411f",
-    "README.md": "3fc3988149ae171ebdc95dc82cb31a4429b668e7cc44ce09148a64ad5e104b29",
-    "claude/creative-brief/.claude-plugin/plugin.json": "1726af2f436428e5bb0f5895cc5fff1f7e8fdcdcb19a03695824a300df5347a2",
+    "README.md": "58cf57773100b86ad0ed408f38af86687689c962d8a1cf58b4e640e129211810",
+    "claude/creative-brief/.claude-plugin/plugin.json": "827f22f626293ec964e72a8b1297db88bf085bab3cdce26d69b671fbd5846bc1",
+    "claude/creative-brief/skills/creative-brief-beta/SKILL.md": "accb83c87afd11c7c966f8cadcf71e4a0bcd2b84f5298c0f0def237e88da6684",
     "claude/creative-brief/skills/creative-brief/SKILL.md": "089f2430a9b384bcab95c8ef71393479d6dd3f247d12830ff9b18af871b9adf4",
-    "docs/INSTALL_PROMPT.md": "2b9fb10995d7063f67153ce7d98c3e28501f27316667d9902a95bcfc9bdce6b4",
+    "docs/INSTALL_PROMPT.md": "cb2bddaea712aea5e996dc6f6ca4dc176238fd4b814a55e7ba6c63d3d3685047",
     "docs/claude-settings.fragment.json": "e00f40e599e887d71d1efa682bb3a00573ff908c3d16f02dd76c49a991de644a",
-    "gemini-extension.json": "c1f47af706fcc2ab18aca1994c6971ce034b97048ec2e8dddac42f351ca7553d",
+    "gemini-extension.json": "af93ee8b0f48c52fde8fcd4e2b2ac4781326a5409605fab534d70b8b6305e5a4",
+    "mcp_config.json": "08f25eb31169cabd3ebe8405882c83bf72d49e3fb0851e6ce6036c4bc804fbc1",
     "plugins/creative-work-brief-architect/mcp.json": "46698924e91fe8977a90c7894b1ed5b5b0b37d2459aa860c338926c13e9af536",
-    "plugins/creative-work-brief-architect/plugin.json": "7504941560dc2955aa10a8139bd5b7f5d8abd0598aeaa0fc9fcc2c9fcf902719",
+    "plugins/creative-work-brief-architect/plugin.json": "fc6ab20acf777c4ac1e17127ebba862ab95cb6ae5ff54d2a54a1869b74690c89",
+    "plugins/creative-work-brief-architect/skills/creative-brief-beta/SKILL.md": "accb83c87afd11c7c966f8cadcf71e4a0bcd2b84f5298c0f0def237e88da6684",
+    "plugins/creative-work-brief-architect/skills/creative-brief-beta/agents/openai.yaml": "c129aa8ce883e2a9bb2bfe26e96d7e0d4d83fa29354c68fb10ff344e6b857bef",
     "plugins/creative-work-brief-architect/skills/creative-brief/SKILL.md": "089f2430a9b384bcab95c8ef71393479d6dd3f247d12830ff9b18af871b9adf4",
     "plugins/creative-work-brief-architect/skills/creative-brief/agents/openai.yaml": "7fc4f2ca1ee7af30e58095f3f31b7b9cdac3a507fdd7d533387c8eaefc08c91b",
+    "skills/creative-brief-beta/SKILL.md": "accb83c87afd11c7c966f8cadcf71e4a0bcd2b84f5298c0f0def237e88da6684",
     "skills/creative-brief/SKILL.md": "089f2430a9b384bcab95c8ef71393479d6dd3f247d12830ff9b18af871b9adf4"
   }
 }
