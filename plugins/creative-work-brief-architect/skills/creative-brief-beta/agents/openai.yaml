@@ -1,0 +1,6 @@
+interface:
+  display_name: "Creative Brief Beta"
+  short_description: "Prova il canale beta in una sessione separata."
+  default_prompt: "Usa $creative-brief-beta per avviare o riprendere la beta nella cartella autorizzata."
+policy:
+  allow_implicit_invocation: false

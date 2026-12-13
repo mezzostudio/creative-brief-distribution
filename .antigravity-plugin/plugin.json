@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "creative-brief",
+  "displayName": "Creative Brief",
+  "version": "2.3.0",
+  "description": "Creative Brief via MCP con due skill. La stabile è il percorso ordinario. La beta si usa su richiesta esplicita.",
+  "author": {
+    "name": "Jacopo Scudellari"
+  },
+  "suggestedPrompts": [
+    "Avvia il progetto dalla cartella autorizzata e analizza tutti i file prima dell’intervista."
+  ]
+}

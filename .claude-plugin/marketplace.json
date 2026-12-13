@@ -8,7 +8,7 @@
     {
       "name": "creative-brief",
       "source": "./claude/creative-brief",
-      "description": "Collega il progetto al metodo privato Creative Brief eseguito dal server, con accesso personale su invito e skill minima indipendente dal modello."
+      "description": "Creative Brief via MCP con due skill. La stabile è il percorso ordinario. La beta si usa su richiesta esplicita."
     }
   ]
 }
